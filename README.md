@@ -1,2 +1,20 @@
 # PCB-Component-Library-Portfolio
-Professional PCB component library portfolio including schematic symbols, PCB footprints, and 3D CAD models for KiCad, Altium Designer, and other ECAD tools.
+
+Welcome to my PCB component library portfolio.
+
+This repository showcases professionally designed electronic component libraries, including:
+
+- PCB footprints
+- Schematic symbols
+- 3D CAD (STEP) models
+- Components verified against manufacturer datasheets
+- IPC-compliant designs where applicable
+
+Supported ECAD software:
+
+- KiCad
+- Altium Designer
+- Cadence Allegro (planned)
+- OrCAD (planned)
+
+Each example contains documentation, images, and the generated library files.
